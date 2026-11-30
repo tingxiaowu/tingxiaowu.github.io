@@ -1,0 +1,71 @@
+.beautwilight-gallery-page main {
+  overflow: clip;
+}
+
+.beautwilight-intro {
+  padding-bottom: clamp(64px, 8vw, 104px);
+}
+
+.beautwilight-video {
+  width: min(880px, 100%);
+}
+
+.beautwilight-longform {
+  width: min(1600px, 100%);
+  margin: 0 auto;
+  padding: 0;
+  font-size: 0;
+  line-height: 0;
+  background: #fff;
+}
+
+.beautwilight-longform img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  display: block;
+  border: 0;
+}
+
+.portfolio-gallery-stage-beautwilight {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+.portfolio-gallery-hero-beautwilight {
+  color: #111;
+  background: #fff;
+}
+
+.portfolio-gallery-hero-beautwilight .portfolio-project-header h1,
+.portfolio-gallery-hero-beautwilight .project-intro,
+.portfolio-gallery-hero-beautwilight .project-attribution,
+.portfolio-gallery-hero-beautwilight .project-disciplines,
+.portfolio-gallery-hero-beautwilight .portfolio-back {
+  color: #111;
+}
+
+.portfolio-gallery-hero-beautwilight .portfolio-back:hover {
+  color: #555;
+}
+
+.portfolio-gallery-hero-beautwilight .portfolio-gallery-hero-media figcaption {
+  color: #666;
+}
+
+@media (max-width: 640px) {
+  .beautwilight-intro {
+    padding-bottom: 48px;
+  }
+
+  .beautwilight-longform {
+    width: 100%;
+  }
+}
+
+[data-theme="dark"] .beautwilight-longform {
+  background: #fff;
+}
